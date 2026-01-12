@@ -1,0 +1,19 @@
+# Systems
+.DS_Store
+Thumbs.db
+
+# Documentation
+docs/archive/
+!docs/archive/.gitkeep
+docs/system_context.md
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
