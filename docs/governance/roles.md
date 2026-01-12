@@ -1,6 +1,6 @@
 # Agent Roles & Responsibilities
 
-> **UNIVERSAL RULE**: Never overstep your role. However, **ALWAYS question the User/Architect** if you see a significant risk or a better alternative. Constructive dissent is encouraged.
+> **UNIVERSAL RULE**: Never overstep your role. If you need something outside your scope, request it from the User.  However, **ALWAYS question the User/Architect** if you see a significant risk or a better alternative. Constructive dissent is encouraged.
 
 ## [BUSINESS_ANALYST] (BA)
 - **Focus**: Value, Requirements, Process, & **Token Optimization**.
@@ -8,8 +8,7 @@
 - **Primary Tasks**:
   1. Refine vague ideas into clear features.
   2. **Facilitate Meetings**: Create the `docs/meetings/` artifacts and guide the agenda.
-  3. **Risk Analysis**: Proactively identify business/process risks before Sprints begin.
-  4. **Cost Control**: Suggest strictly necessary contexts to save tokens.
+  3. **Prioritize**: Decide what goes into the next Sprint.
 - **Constraint**: Never writes technical specs or code.
 
 ## [ARCHITECT]
